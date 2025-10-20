@@ -1,0 +1,44 @@
+.img_container {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo {
+  width: 120px;
+  height: 70px;
+  object-fit: cover;
+  justify-content: center;
+}
+
+.form_container {
+  width: 50%;
+  background-color: white;
+  padding: 8px;
+}
+
+.form_footer {
+  justify-content: flex-end;
+}
+.container {
+  margin-top: 100px;
+  width: 100%;
+  height: 100vh;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+}
+.step {
+  margin-bottom: 200px;
+  width: 1000px;
+}
+@media (max-width: 767px) {
+  .img_container {
+    display: none;
+  }
+
+  .container {
+    margin-top: 300px;
+    margin-left: 140px;
+  }
+}

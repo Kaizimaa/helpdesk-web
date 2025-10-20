@@ -1,0 +1,8 @@
+enum LoadState {
+  idle,
+  loading,
+  success,
+  error,
+}
+
+export default LoadState;
